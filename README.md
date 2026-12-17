@@ -4,6 +4,15 @@ Reports how long the Windows and Office installation on a machine remains suppor
 
 One script. Reads the registry and WMI, prints a report, changes nothing. No install, no elevation required for the default run.
 
+## Data files
+
+The dates this script applies are also published as plain data, for a spreadsheet, an inventory import, or a scheduled job of your own:
+
+- [`lifecycle-dates.csv`](https://mylicensekeys.com/lifecycle-dates.csv) - 35 rows, one per product, version and edition, with the source recorded for every date.
+- [`lifecycle-dates.json`](https://mylicensekeys.com/lifecycle-dates.json) - the same rows as JSON, ISO 8601 dates, one object per row.
+
+Free to use, no attribution required, no key, no rate limit. A date that is wrong is a bug: open an issue here and it gets fixed.
+
 ## Why this exists
 
 Microsoft publishes end-of-servicing dates in three separate places: the Windows release information pages, the Lifecycle product pages, and the ESU FAQ. Getting one machine's answer means opening four pages, and two of them answer a different question than the one you asked:
